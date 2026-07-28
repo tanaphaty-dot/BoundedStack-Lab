@@ -1,0 +1,14 @@
+# Ignore Compiled Java files (.class)
+*.class
+
+# Ignore OS metadata files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE settings (VS Code / IntelliJ / Eclipse)
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
